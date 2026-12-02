@@ -24,6 +24,10 @@ Después visita <http://127.0.0.1:4177/>.
 
 ## Estado de la maqueta
 
+### Logo y favicon
+
+Cabecera con `assets/logo-abantotech.svg` y pie con `assets/logo-abantotech-negativo.svg`. Ambos tienen Sora convertida a contornos. Favicon en SVG, ICO y PNG; icono Apple incluido. El workflow empaqueta estos archivos. Para trasladar la web, conservar los SVG del logo, los iconos de `assets/` y `favicon.ico` en la raíz.
+
 ### Recorrido editorial actualizado
 
 Servicios, método y equipo incorporan una serie de tres imágenes de trabajo y composiciones diferenciadas. El método usa una vista fija y progreso por scroll en escritorio, con recorrido normal en móvil; el ejemplo tiene transiciones e indicador de etapas. La escena humana y presentación se reúnen en «Nosotros». Véase [detalle y verificación](REVISION-EDITORIAL.md).
