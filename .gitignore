@@ -1,0 +1,8 @@
+_site/
+.DS_Store
+Thumbs.db
+
+# Material de trabajo no publicado en este repositorio público.
+AUDITORIA-DISENO.md
+refinar-diseno.mjs
+assets/FONDOS-AERO.md

@@ -1,0 +1,107 @@
+/* Revisión de diseño: jerarquía editorial, legibilidad y controles. */
+:root{scroll-padding-top:108px}
+.prototype{font-size:13px;padding:10px 24px}
+.prototype span{font-size:11px}
+.header-inner{height:84px}
+.header nav{gap:24px;font-size:14px}
+.header nav>a[aria-current=location]:not(.button){color:var(--blue);text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+.brand span{font-size:11px}
+.button{font-size:14px;min-height:48px;border-radius:6px}
+.button.small{font-size:14px}
+.text-link{font-size:14px}
+.eyebrow{font-size:12px;letter-spacing:.1em}
+.hero{padding:64px 0 60px;background:linear-gradient(115deg,#fff 45%,#edf6f6)}
+.hero-grid{grid-template-columns:1.05fr 1fr;gap:64px}
+.hero h1{font-size:clamp(43px,4.3vw,62px);line-height:1.12;letter-spacing:-.055em}
+.hero .lead{font-size:17px;line-height:1.8;max-width:510px}
+.hero-foot{font-size:12px;line-height:1.8;max-width:440px}
+.hero-visual{padding:0}
+.visual-caption{font-size:10px;line-height:1.6;margin-bottom:16px;letter-spacing:.04em}
+.visual-caption>span:first-child{max-width:260px}
+.demo-tag{font-size:11px;padding:6px 10px}
+.workflow-preview{border:1px solid #cddfe6;border-radius:12px;background:white;box-shadow:0 20px 60px #142b4510;overflow:hidden;position:relative}
+.workflow-preview:before{content:'';height:4px;background:linear-gradient(90deg,var(--blue),var(--teal));display:block}
+.preview-heading{padding:28px 28px 20px}
+.preview-label{font-size:10px;letter-spacing:.1em;color:#52697e;font-weight:500}
+.preview-heading h3{font-size:29px;line-height:1.28;font-weight:500;letter-spacing:-.04em;margin:14px 0 15px}
+.preview-heading p{font-size:12px;color:#52697e;margin:0}
+.preview-heading strong{font-weight:500;color:var(--navy)}
+.preview-stages{list-style:none;margin:0;padding:0 16px 16px}
+.preview-stages li{position:relative;padding:17px 12px;display:flex;align-items:flex-start;gap:13px;border-radius:7px}
+.preview-stages li.current{background:#eef4ff}
+.stage-dot{display:grid;place-items:center;width:26px;height:26px;flex-shrink:0;border:1px solid #c9d8e5;border-radius:50%;color:#267668;font-size:14px;line-height:1}
+.current .stage-dot{background:var(--blue);border-color:var(--blue);color:white;font-size:9px}
+.preview-stages strong{display:block;font-size:14px;font-weight:500;line-height:1.5}
+.preview-stages div>span{display:block;font-size:12px;color:#52697e;line-height:1.7;margin-top:4px}
+.stage-state{margin-left:auto;font-size:10px;color:#267668;padding-top:3px;white-space:nowrap}
+.current .stage-state{color:#2159ae}
+.preview-bottom{background:var(--pale);border-top:1px solid #e4ebf1;padding:15px 28px;font-size:12px;display:flex;align-items:center;gap:9px;color:#40546a}
+.preview-dot{width:6px;height:6px;border-radius:50%;background:#198374}
+.visual-bottom{font-size:11px;line-height:1.7;display:block;margin-top:15px}
+.principle-strip .container{font-size:13px;padding-top:21px;padding-bottom:21px}
+.section{padding:88px 0}
+.section-heading{gap:70px;margin-bottom:42px}
+.section-heading>p,.services p,.process p,.about p,.jobs p,.flow-panel>p,.flow-panel ul,.contact-expect p,details p{font-size:16px;line-height:1.8}
+.services{border:0;gap:18px}
+.services article{border:1px solid var(--line);border-radius:8px;padding:28px;background:white}
+.service-symbol{display:grid;place-items:center;width:44px;height:44px;background:#eef4ff;border-radius:8px}
+.service-symbol svg{width:24px;height:24px;display:block}
+.services h3{font-size:19px;line-height:1.4;margin:20px 0 12px}
+.services p{margin-bottom:25px}
+.deliverable{font-size:12px;line-height:1.7;border-top:1px solid var(--line);padding-top:15px;width:100%}
+.scope-note{border-radius:7px;font-size:15px;line-height:1.8}
+.flow-tabs button{min-height:82px}
+.flow-tabs button span{font-size:13px}
+.flow-panel .demo-tag{font-size:10px}
+.flow-record{margin-top:25px;border-radius:4px}
+.flow-record span:not(.status){font-size:12px}
+.flow-record strong{font-size:14px}
+.flow-record small{font-size:11px}
+.flow-record .status{font-size:11px}
+.example-disclaimer{font-size:12px;line-height:1.8}
+.process h3{font-size:19px}
+.process article>span{font-size:12px}
+.working-agreement{grid-template-columns:.9fr 2fr;gap:18px 35px;border-radius:7px}
+.working-agreement>span{font-size:11px;line-height:1.7}
+.working-agreement p{font-size:15px;line-height:1.8}
+.working-agreement .text-link{grid-column:2;justify-self:start;font-size:14px}
+.about-grid{gap:80px}
+.values article{grid-template-columns:1fr;gap:10px;padding:20px 0}
+.values article>span{font-size:20px}
+.values article p{font-size:15px;line-height:1.8}
+.career-notice,.career-foot{font-size:14px;line-height:1.8}
+.job-type{font-size:11px}
+.jobs article{padding:30px 0}
+.jobs h3{font-size:24px}
+.jobs .button{min-height:48px;font-size:14px}
+.jobs article>div{max-width:650px}
+summary{font-size:16px;line-height:1.7;min-height:30px}
+summary:after{top:0}
+details{padding:23px 0}
+.faq-grid>div>p:not(.eyebrow){font-size:16px}
+.contact-grid{gap:75px}
+.contact-grid>div>p:not(.eyebrow){font-size:17px}
+.contact-expect>span{font-size:15px}
+.form-panel{padding:32px;border-radius:10px;background:white;box-shadow:0 12px 45px #142b450a;border-top:4px solid var(--blue)}
+.contact{background:linear-gradient(120deg,#fff 25%,#f3f6fa)}
+.form-heading h3{font-size:23px}
+.form-heading .demo-tag{font-size:10px}
+.form-note{font-size:13px;line-height:1.8}
+label{font-size:14px}
+input:not([type=checkbox]),select,textarea{font-size:16px;min-height:49px;padding:13px 12px;border-radius:5px}
+.checkbox{font-size:13px;gap:12px;line-height:1.8}
+.checkbox input{width:19px;height:19px;margin-top:2px}
+.form-bottom{font-size:12px;line-height:1.7}
+.footer-top>div{font-size:15px;gap:14px}
+.footer-top>p{font-size:16px}
+.footer-bottom{font-size:12px;line-height:1.8}
+.modal-close{width:44px;height:44px;right:8px;top:6px}
+dialog p,dialog li{font-size:16px}
+dialog h3{font-size:18px}
+@media(min-width:1600px){.hero{padding:85px 0}.hero h1{font-size:64px}}
+@media(max-width:1100px){.hero-grid{gap:35px}.hero h1{font-size:48px}.header nav{font-size:13px;gap:16px}.services{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:40px}.about-grid{gap:50px}.stage-state{display:none}.section-heading{gap:40px}}
+@media(max-width:950px){.header-inner{height:78px}.menu-toggle{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:white;padding:10px 14px;border-radius:5px;font-size:14px;min-height:44px}.header nav{display:none;position:absolute;top:78px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:20px 28px;flex-direction:column;align-items:stretch;gap:8px;font-size:16px}.header nav.open{display:flex}.header nav>a:not(.button){padding:10px 0}.header nav .button{width:100%;margin-top:8px}.hero h1{font-size:43px}.hero .lead{font-size:16px}.hero .actions{flex-direction:column;align-items:flex-start}.preview-heading{padding:24px}.preview-heading h3{font-size:26px}.preview-stages{padding:0 10px 12px}.preview-stages li{gap:10px;padding:15px 12px}.preview-stages strong{font-size:13px}.preview-stages div>span{font-size:11px}}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:38px}.hero{padding:46px 0}.hero h1{font-size:clamp(40px,7vw,56px);max-width:600px}.hero .lead{font-size:17px}.hero .actions{flex-direction:row;align-items:center}.hero-visual{max-width:600px}.preview-heading h3{font-size:30px}.preview-stages strong{font-size:16px}.preview-stages div>span{font-size:14px}.preview-stages li{padding:19px 14px}.stage-state{display:block;font-size:12px}.visual-caption{font-size:10px}.visual-caption>span:first-child{max-width:250px}.visual-bottom{font-size:12px}.section{padding:65px 0}.section-heading{gap:23px}.principle-strip .container{font-size:12px}.services article{padding:25px}.working-agreement{grid-template-columns:1fr}.working-agreement .text-link{grid-column:auto}.contact-grid,.about-grid{gap:35px}.flow-tabs button{font-size:16px}.flow-tabs button span{font-size:12px}.flow-panel{padding:28px}.flow-record{flex-wrap:wrap}.values article{grid-template-columns:1fr 2fr;gap:25px}.form-panel{max-width:none}.footer-bottom{font-size:12px}}
+@media(max-width:480px){:root{scroll-padding-top:94px}.container{width:calc(100% - 40px)}.prototype{padding:9px 18px;font-size:11px;line-height:1.6}.prototype span{font-size:10px;letter-spacing:.07em;margin:0 0 2px}.brand{font-size:22px}.brand span{font-size:10px}.hero .eyebrow{font-size:10px;letter-spacing:.08em;margin-bottom:22px}.hero h1{font-size:42px;line-height:1.12;margin-bottom:23px}.hero .lead{font-size:16px;line-height:1.85}.hero .actions{flex-direction:column;align-items:stretch;gap:17px;margin-top:28px}.hero .actions .text-link{align-self:center}.hero-foot{font-size:12px;text-align:center;margin-top:20px}.hero-grid{gap:30px}.visual-caption{align-items:flex-start;font-size:9px;gap:14px}.visual-caption>span:first-child{font-size:9px;max-width:170px}.visual-caption .demo-tag{font-size:10px}.preview-heading{padding:23px 22px 15px}.preview-heading h3{font-size:27px}.preview-stages{padding:0 9px 10px}.preview-stages strong{font-size:14px}.preview-stages div>span{font-size:12px}.preview-stages li{padding:16px 12px;gap:10px}.stage-state{display:none}.preview-bottom{padding:15px 22px;font-size:12px}.visual-bottom{font-size:11px}.principle-strip .container{font-size:13px;gap:12px;padding-top:23px;padding-bottom:23px}.services{grid-template-columns:1fr;gap:14px}.services h3{font-size:20px}.deliverable{font-size:12px}.section-heading h2,h2{font-size:32px}.section-heading>p{font-size:16px}.eyebrow{font-size:11px}.scope-note{padding:24px}.flow-tabs{grid-template-columns:1fr}.flow-tabs button{min-height:65px;padding:13px 18px;font-size:16px}.flow-tabs button span{font-size:12px}.flow-panel h3{font-size:26px}.flow-panel .demo-tag{font-size:10px}.flow-record strong{font-size:13px}.flow-record .status{font-size:11px}.example-disclaimer{font-size:12px}.values article{grid-template-columns:1fr;gap:9px}.jobs h3{font-size:23px}.jobs .button{font-size:14px}.career-notice{padding:18px}.form-panel{padding:25px 20px}.form-heading h3{font-size:21px}.form-note{font-size:13px}.checkbox{font-size:13px}.checkbox input{width:19px;height:19px}.footer .brand span{font-size:11px}dialog{padding:39px 24px 28px}.modal-title{font-size:27px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media print{.hero{background:white;padding:25px 0}.workflow-preview{box-shadow:none}.services{gap:15px}.services article{padding:20px}.contact{background:white}.section{padding:30px 0}.header nav{display:none}}

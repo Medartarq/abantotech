@@ -1,0 +1,68 @@
+/* Aero: fondos locales, superficies translúcidas y movimiento progresivo. */
+:root{--glass-border:#ffffffc9;--glass-shadow:0 18px 55px #153b6410}
+body{background:#f7fbfe}
+.header{background:#ffffffd9;border-bottom-color:#ffffffdc;box-shadow:0 4px 24px #142b4506;backdrop-filter:blur(22px) saturate(145%)}
+.hero{position:relative;isolation:isolate;background-color:#edf7fb;background-image:linear-gradient(90deg,#ffffffed 0%,#ffffffc9 38%,#f1fbff50 100%),url('assets/aero-light.png');background-size:cover;background-position:center;overflow:hidden}
+.hero:before{content:'';position:absolute;z-index:-1;width:420px;height:420px;right:-130px;top:-160px;border-radius:50%;background:radial-gradient(circle,#80efeb38,transparent 68%);pointer-events:none;animation:aero-glow 12s ease-in-out infinite alternate}
+.hero-copy{position:relative;z-index:1}
+.hero .lead{color:#314c64}
+.hero h1 em{color:#165dde;text-shadow:0 2px 25px #ffffffbd}
+.workflow-preview{background:#ffffffc9;border:1px solid #ffffff;border-radius:18px;backdrop-filter:blur(18px) saturate(130%);box-shadow:0 28px 65px #1b5c8f1c,inset 0 1px 0 #fff;animation:aero-arrive .8s ease-out both}
+.workflow-preview:before{height:3px;background:linear-gradient(90deg,#165dde,#20b8b1,#d8fffd)}
+.preview-heading{background:linear-gradient(135deg,#ffffff7d,#e9fbff25)}
+.preview-stages li.current{background:#e9f3ffb8;border:1px solid #ffffffb3;box-shadow:0 5px 18px #165dde08}
+.preview-stages li:not(.current){border:1px solid transparent}
+.preview-bottom{background:#f3faff9c;border-top-color:#ffffffc9}
+.demo-tag{background:#ffffffbf;border-color:#a8d7d9;color:#125f60;backdrop-filter:blur(8px)}
+.visual-caption,.visual-bottom{color:#3d596d}
+.principle-strip{position:relative;background:#ffffffb8;border-color:#e0edf4;backdrop-filter:blur(12px)}
+#servicios{background:radial-gradient(ellipse at 0 70%,#d9f4f440,transparent 60%),#f8fbfe}
+.services article{background:linear-gradient(135deg,#fffffff5,#f2f9ffb5);border:1px solid #ffffff;border-radius:14px;box-shadow:0 4px 22px #142b4506;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.services article:hover{transform:translateY(-5px);border-color:#b6d8f2;box-shadow:0 17px 35px #165dde10}
+.service-symbol{background:linear-gradient(145deg,#fff,#deedff);border:1px solid white;border-radius:12px;box-shadow:0 4px 12px #165dde0a,inset 0 1px 0 #fff}
+.scope-note,.working-agreement{background:linear-gradient(110deg,#e9f4f8,#f4faff);border:1px solid #fff;border-radius:12px;box-shadow:0 4px 20px #142b4505}
+.example{position:relative;isolation:isolate;background-color:#142b45;background-image:linear-gradient(90deg,#10283ff2,#10283fd9 45%,#10283f8c),url('assets/aero-dark.png');background-position:center;background-size:cover;overflow:hidden}
+.example .section-heading>p{color:#d5e4ef}
+.example .flow-panel{background:#fffffff0;border:1px solid #fff;border-radius:14px;backdrop-filter:blur(20px);box-shadow:0 15px 55px #03192c25}
+.flow-tabs button{border-radius:0 9px 9px 0;transition:background .2s,border-color .2s}
+.flow-tabs button:hover{background:#ffffff10}
+.flow-tabs button[aria-selected=true]{background:linear-gradient(90deg,#20b8b125,#ffffff08);box-shadow:inset 0 1px 0 #ffffff0d}
+.flow-tabs button[aria-selected=true] span{color:#a0eee8}
+.example-disclaimer{color:#c2d5e5}
+#metodo{background:linear-gradient(180deg,#fff,#f4f9fc)}
+.process article:before{width:45px;box-shadow:0 0 12px #20b8b132}
+.about{background-color:#eaf6f8;background-image:linear-gradient(90deg,#eff9fbf5,#f0faffd9),url('assets/aero-light.png');background-size:cover;background-position:right bottom}
+.values{background:#ffffff69;border:1px solid #ffffffc9;border-radius:16px;padding:12px 27px;backdrop-filter:blur(14px)}
+.values article{border-color:#d3e4e8}
+.values article:last-child{border:0}
+.careers{background:linear-gradient(145deg,#f8fcff,#eef5fb)}
+.career-notice{background:#ffffffac;border-radius:0 9px 9px 0}
+.jobs article{padding:28px;margin-top:15px;background:#ffffffb8;border:1px solid #ffffff;border-radius:12px;box-shadow:0 4px 20px #142b4505}
+.jobs .button.outline{background:#ffffff8c;border-color:#b5cde1}
+.jobs .button.outline:hover{background:#eaf4ff;border-color:#6a9dc8}
+.faq{background:linear-gradient(130deg,#edf6fa,#f8fcff)}
+.questions{padding:28px;background:#ffffff9c;border:1px solid #fff;border-radius:15px;box-shadow:0 10px 30px #142b4505}
+.questions details:last-child{border:0;padding-bottom:0}
+.contact{background-color:#eff8fc;background-image:linear-gradient(100deg,#f5fbffeb,#eff8ffbd),url('assets/aero-light.png');background-position:center bottom;background-size:cover}
+.form-panel{background:#ffffffe3;border:1px solid white;border-top:3px solid #165dde;border-radius:16px;box-shadow:0 18px 60px #142b4510;backdrop-filter:blur(20px)}
+input:not([type=checkbox]),select,textarea{background-color:#ffffffd9;border-color:#c5d9e6;box-shadow:inset 0 2px 4px #142b4503}
+.button{position:relative;background:linear-gradient(145deg,#2472ef,#165dde 70%);border-color:#1c63d9;box-shadow:0 5px 15px #165dde19,inset 0 1px 0 #ffffff3b;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.button:hover{background:linear-gradient(145deg,#1b66db,#104cbf);box-shadow:0 8px 22px #165dde2b;transform:translateY(-2px)}
+.button:active{transform:translateY(0)}
+.button.outline{box-shadow:inset 0 1px 0 #fff;background:linear-gradient(145deg,#fff,#f0f7ff)}
+.footer{background-color:#142b45;background-image:linear-gradient(90deg,#10283ff5,#10283fe6),url('assets/aero-dark.png');background-position:center bottom;background-size:cover}
+dialog{background:#fffffff5;border:1px solid #fff;border-radius:17px;box-shadow:0 25px 100px #052d5050}
+dialog[open]{animation:aero-dialog .22s ease-out both}
+@keyframes aero-arrive{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes aero-glow{from{transform:translate(0,0);opacity:.5}to{transform:translate(-35px,25px);opacity:1}}
+@keyframes aero-dialog{from{opacity:0;transform:translateY(9px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+@supports (animation-timeline:view()){
+  @media(prefers-reduced-motion:no-preference){
+    .services article,.process article,.values article{animation:aero-arrive linear both;animation-timeline:view();animation-range:entry 0% entry 22%}
+  }
+}
+@media(max-width:950px){.header nav{background:#f9fdfff5;backdrop-filter:blur(22px)}}
+@media(max-width:800px){.hero{background-image:linear-gradient(180deg,#fffffff0,#f6fcffd1 50%,#edfaff88),url('assets/aero-light.png');background-position:65% center}.hero:before{animation:none}.example{background-image:linear-gradient(90deg,#10283ff2,#10283fd9),url('assets/aero-dark.png')}.workflow-preview{animation:none}.jobs article{padding:25px}.values{padding:10px 23px}.questions{padding:25px}.flow-panel{backdrop-filter:none}}
+@media(max-width:480px){.jobs article{padding:23px 20px}.questions{padding:22px 19px}.questions summary{font-size:15px}.values{padding:8px 23px}.hero .lead{color:#314c64}.services article{transform:none!important}.career-notice{font-size:14px}.hero-visual .visual-caption{color:#314c64}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body,.hero,.example,.about,.careers,.contact,.faq,.footer,#metodo,#servicios{background:white!important;background-image:none!important;color:#142b45}.hero:before{display:none}.workflow-preview,.services article,.scope-note,.working-agreement,.values,.jobs article,.questions,.form-panel,.example .flow-panel{background:white;box-shadow:none;backdrop-filter:none;border:1px solid #dce5ee}*{animation:none!important;transition:none!important}.example .section-heading>p,.example-disclaimer{color:#40546a}}
