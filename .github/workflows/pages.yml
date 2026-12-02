@@ -30,8 +30,8 @@ jobs:
       - name: Preparar sitio público
         run: |
           mkdir -p _site/assets
-          cp index.html styles.css refinements.css aero.css app.js .nojekyll _site/
-          cp assets/Sora-variable.ttf assets/OFL-Sora.txt assets/aero-light.png assets/aero-dark.png _site/assets/
+          cp index.html styles.css refinements.css aero.css human.css journey.css app.js .nojekyll _site/
+          cp assets/Sora-variable.ttf assets/OFL-Sora.txt assets/aero-light.png assets/aero-dark.png assets/diagnostico.png assets/diseno-proceso.png assets/aprendizaje.png assets/human-collaboration.png assets/human-technology.png _site/assets/
 
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v4
