@@ -31,7 +31,8 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp index.html styles.css refinements.css aero.css human.css journey.css app.js .nojekyll favicon.ico _site/
-          cp assets/Sora-variable.ttf assets/OFL-Sora.txt assets/aero-light.png assets/aero-dark.png assets/diagnostico.png assets/diseno-proceso.png assets/aprendizaje.png assets/human-collaboration.png assets/human-technology.png assets/favicon.svg assets/favicon-32.png assets/favicon-192.png assets/apple-touch-icon.png assets/logo-abantotech.svg assets/logo-abantotech-tinta.svg assets/logo-abantotech-negativo.svg _site/assets/
+          cp assets/experiencia.css assets/experiencia.js _site/assets/
+          cp assets/Sora-variable.ttf assets/OFL-Sora.txt assets/aero-light.webp assets/aero-dark.webp assets/diagnostico.webp assets/diseno-proceso.webp assets/aprendizaje.webp assets/human-collaboration.webp assets/human-technology.webp assets/favicon.svg assets/favicon-32.png assets/favicon-192.png assets/apple-touch-icon.png assets/logo-abantotech.svg assets/logo-abantotech-tinta.svg assets/logo-abantotech-negativo.svg _site/assets/
 
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v4

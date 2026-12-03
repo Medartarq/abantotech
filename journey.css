@@ -43,3 +43,49 @@
 @media(prefers-reduced-motion:reduce){.hero-context,.service-group,.talent-photo{animation:none!important}.method-meter span,.method-steps article,.method-steps article:before{transition:none}.diagnosis-photo,.method-visual{position:relative;top:auto}}
 @media print{.hero-context{display:none}.service-editorial,.method-journey,.talent-layout{display:block}.diagnosis-photo,.method-visual{position:relative;top:auto;height:300px}.method-steps article{min-height:0}.service-group{break-inside:avoid}.company-scene{min-height:0}.talent-photo{display:none}.about .about-grid{padding:20px 0}.flow-overview{display:none}}
 .header .brand{display:flex;align-items:center;flex-shrink:0}.brand img{display:block;width:265px;height:auto;max-width:100%}.footer .brand img{width:300px}@media(max-width:1100px){.header .brand img{width:235px}}@media(max-width:480px){.header .brand img{width:215px}.header-inner{gap:14px}.menu-toggle{padding:9px 11px}.footer .brand img{width:270px}}
+
+/* Portada del recorrido de proyecto. */
+.header nav > a { white-space: nowrap; }
+.hero h1 { text-wrap: balance; }
+.hero .lead { max-width: 34rem; }
+.cover-case {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #cddfe8;
+  border-radius: 1rem;
+  box-shadow: 0 1.35rem 3.5rem -1.8rem #183b5b55;
+}
+.cover-case .human-hero {
+  min-height: clamp(19rem, 28vw, 26rem);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background-size: cover;
+  background-position: center 42%;
+}
+.cover-case .human-hero::before { background: linear-gradient(0deg, #0d213aeb 0%, #122b4480 27%, transparent 62%); }
+.case-caption { position: absolute; inset: auto 1.65rem 1.4rem; color: #fff; }
+.case-caption span { color: #bff5ed; font-size: .75rem; letter-spacing: .09em; font-weight: 600; }
+.case-caption p { margin: .5rem 0 0; color: #fff; font-size: clamp(1.2rem, 2vw, 1.65rem); line-height: 1.3; font-weight: 550; letter-spacing: -.035em; }
+.cover-case figcaption { display: flex; align-items: center; gap: .8rem; padding: 1rem 1.55rem; }
+.case-symbol { flex: none; display: grid; place-items: center; width: 2rem; aspect-ratio: 1; border-radius: 50%; background: #e0f5ee; color: #176950; font-weight: 600; }
+.cover-case figcaption strong, .cover-case figcaption small { display: block; }
+.cover-case figcaption strong { font-size: .94rem; font-weight: 550; }
+.cover-case figcaption small { margin-top: .15rem; color: #465c70; font-size: .8125rem; }
+@media (min-width: 1101px) {
+  .hero h1 { font-size: clamp(3rem, 3.85vw, 3.55rem); }
+}
+@media (max-width: 800px) {
+  .cover-case { width: 100%; max-width: 100%; }
+  .cover-case .human-hero { min-height: clamp(13rem, 48vw, 21rem); background-position: center 44%; }
+  .case-caption { inset: auto 1.1rem 1rem; }
+  .cover-case figcaption { padding: .85rem 1rem; }
+}
+@media (max-width: 359px) {
+  .header .brand img { width: 10.5rem; }
+  .hero h1 { font-size: 2.2rem; }
+}
+@media print { .cover-case { display: none; } }

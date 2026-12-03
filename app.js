@@ -19,18 +19,29 @@ function showApplication(title){content.innerHTML=`<span class="demo-tag">FORMUL
 document.querySelector('#privacy').addEventListener('click',()=>openModal('<span class="demo-tag">INFORMACIÓN DE ESTA VERSIÓN</span><h2 class="modal-title" id="modal-title">Privacidad de la maqueta</h2><p>Este sitio estático no incorpora analítica, cookies de seguimiento ni servicios externos de formularios. Las fuentes se sirven desde los archivos del sitio.</p><p>Las solicitudes y postulaciones se simulan en la memoria de la página. No se transmiten a ABANTOTECH ni se guardan en almacenamiento persistente del navegador. Usa datos ficticios. El navegador puede ofrecer funciones propias de autocompletado.</p><p>El proveedor que aloje la web puede registrar las visitas conforme a sus propias condiciones. Antes del lanzamiento real deberán definirse el responsable, la política de privacidad y el tratamiento de datos del sistema conectado.</p>'));
 document.querySelector('#project-fields').disabled=false;
 
-// Mantener visible la ubicación del visitante sin añadir pasos de navegación.
-const sectionLinks=[...nav.querySelectorAll('a[href^="#"]')];
-const sectionObserver=new IntersectionObserver(entries=>{
-  for(const entry of entries)if(entry.isIntersecting){
-    sectionLinks.forEach(link=>{
-      const active=link.hash==='#'+entry.target.id;
-      if(active)link.setAttribute('aria-current','location');
+// La banda activa coincide con el punto de llegada de los enlaces internos.
+const sectionLinks = [...nav.querySelectorAll('a[href^="#"]')];
+const sections = [...document.querySelectorAll('main > section[id]')];
+let sectionObserver;
+function observeNavigation() {
+  if (!('IntersectionObserver' in window)) return;
+  sectionObserver?.disconnect();
+  const top = Math.min(innerHeight - 1, parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0);
+  const bottom = Math.max(0, innerHeight - top - 2);
+  sectionObserver = new IntersectionObserver(() => {
+    const current = sections.find(section => {
+      const rect = section.getBoundingClientRect();
+      return rect.top <= top + 2 && rect.bottom > top;
+    });
+    sectionLinks.forEach(link => {
+      if (current && link.hash === '#' + current.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
-  }
-},{rootMargin:'-18% 0px -55% 0px'});
-document.querySelectorAll('main section[id]').forEach(section=>sectionObserver.observe(section));
+  }, {rootMargin: `-${top}px 0px -${bottom}px 0px`});
+  sections.forEach(section => sectionObserver.observe(section));
+}
+observeNavigation();
+window.addEventListener('resize', observeNavigation);
 
 function updateFlowPreview(tab){
   const index=tabs.indexOf(tab);
@@ -43,7 +54,7 @@ function updateFlowPreview(tab){
 }
 const methodSteps=[...document.querySelectorAll('[data-method-step]')];
 const methodVisual=document.querySelector('.method-visual');
-if(methodSteps.length&&methodVisual){
+if(methodSteps.length&&methodVisual&&'IntersectionObserver' in window){
   const methodObserver=new IntersectionObserver(entries=>{
     const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
     if(!visible.length)return;
